@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-silk: #fcfaf7;
+  --color-onyx: #0f0f0f;
+  --color-accent: #c5a059;
+  
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --letter-spacing-super-wide: 0.4em;
+  
+  --font-size-10xl: 10rem;
+  --font-size-11xl: 12rem;
+}
+
+@layer base {
+  body {
+    @apply transition-colors duration-500 bg-silk text-onyx;
+  }
+}
+
+@layer utilities {
+  .text-glass {
+    @apply bg-clip-text text-transparent bg-gradient-to-br from-white/80 to-white/20;
+  }
+  
+  .bg-noise {
+    background-image: url("https://www.transparenttextures.com/patterns/pinstripe.png");
+  }
+
+  .text-vertical {
+    writing-mode: vertical-rl;
+  }
+}
+
+:root {
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5a059;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8894a;
+}
