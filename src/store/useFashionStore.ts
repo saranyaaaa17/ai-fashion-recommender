@@ -1,6 +1,5 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { Outfit } from '../types';
 
 interface FashionStore {
   favorites: string[];

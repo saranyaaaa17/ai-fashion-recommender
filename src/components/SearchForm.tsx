@@ -2,7 +2,7 @@ import React from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
-import { Sparkles, Search, MoveRight } from 'lucide-react';
+import { Search, MoveRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const searchSchema = z.object({
